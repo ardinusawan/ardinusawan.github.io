@@ -29,6 +29,9 @@ languages:
       series: series
     menu:
       main:
+        - name: Portofolio
+          url: portofolio/
+          weight: 4
         - name: Archives
           url: archives
           weight: 5
@@ -48,6 +51,9 @@ languages:
       series: IDseries
     menu:
       main:
+        - name: Portofolio
+          url: portofolio/
+          weight: 4
         - name: Arsip
           url: archives
           weight: 5
