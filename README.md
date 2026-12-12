@@ -1,29 +1,18 @@
-# How to Run Locally
-
-1. Install Hugo:
-   ```bash
-   brew install hugo
-   ```
-
-2. Start the local development server:
-   ```bash
-   hugo server --buildDrafts
-   ```
-
-   The site will be available at `http://localhost:1313`
-
-# Setup
-1. Install hugo `brew install hugo`
-1. Create or install a theme:
-  - Create a new theme with the command "hugo new theme <THEMENAME>"
-  - Install a theme from https://themes.gohugo.io/
-1. Edit hugo.yaml, setting the "theme" property to the theme name.
-1. Create new content with the command "hugo new content <SECTIONNAME>/<FILENAME>.<FORMAT>".
-
-See documentation at https://gohugo.io/.
-
-# Update
-https://github.com/adityatelange/hugo-PaperMod/wiki/Installation#installingupdating-papermod
-
-## Example
-- https://github.com/adityatelange/hugo-PaperMod/tree/exampleSite/content
+IyBIb3cgdG8gUnVuIExvY2FsbHkKCjEuIEluc3RhbGwgSHVnbzoKICAgYGBg
+YmFzaAogICBicmV3IGluc3RhbGwgaHVnbwogICBgYGAKCjIuIFN0YXJ0IHRo
+ZSBsb2NhbCBkZXZlbG9wbWVudCBzZXJ2ZXI6CiAgIGBgYGJhc2gKICAgaHVn
+byBzZXJ2ZXIgLS1idWlsZERyYWZ0cwogICBgYGAKCiAgIFRoZSBzaXRlIHdp
+bGwgYmUgYXZhaWxhYmxlIGF0IGBodHRwOi8vbG9jYWxob3N0OjEzMTNgCgoj
+IFNldHVwCjEuIEluc3RhbGwgaHVnbyBgYnJldyBpbnN0YWxsIGh1Z29gCjEu
+IENyZWF0ZSBvciBpbnN0YWxsIGEgdGhlbWU6CiAgLSBDcmVhdGUgYSBuZXcg
+dGhlbWUgd2l0aCB0aGUgY29tbWFuZCAiaHVnbyBuZXcgdGhlbWUgPFRIRU1F
+TkFNRT4iCiAgLSBJbnN0YWxsIGEgdGhlbWUgZnJvbSBodHRwczovL3RoZW1l
+cy5nb2h1Z28uaW8vCjEuIEVkaXQgaHVnby55YW1sLCBzZXR0aW5nIHRoZSAi
+dGhlbWUiIHByb3BlcnR5IHRvIHRoZSB0aGVtZSBuYW1lLgoxLiBDcmVhdGUg
+bmV3IGNvbnRlbnQgd2l0aCB0aGUgY29tbWFuZCAiaHVnbyBuZXcgY29udGVu
+dCA8U0VDVElPTk5BTUU+LzxGSUxFTkFNRT4uPEZPUk1BVD4iLgoKU2VlIGRv
+Y3VtZW50YXRpb24gYXQgaHR0cHM6Ly9nb2h1Z28uaW8vLgoKIyBVcGRhdGUK
+aHR0cHM6Ly9naXRodWIuY29tL2FkaXR5YXRlbGFuZ2UvaHVnby1QYXBlck1v
+ZC93aWtpL0luc3RhbGxhdGlvbiNpbnN0YWxsaW5ndXBkYXRpbmctcGFwZXJt
+b2QKCiMjIEV4YW1wbGUKLSBodHRwczovL2dpdGh1Yi5jb20vYWRpdHlhdGVs
+YW5nZS9odWdvLVBhcGVyTW9kL3RyZWUvZXhhbXBsZVNpdGUvY29udGVudAo=
