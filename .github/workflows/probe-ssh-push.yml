@@ -1,0 +1,7 @@
+name: probe-ssh-push
+on: workflow_dispatch
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo 'ssh push works'
